@@ -38,28 +38,28 @@
 <body>
   <section class="hero">
     <div class="hero-body">
-      <div class="container is-max-desktop">
+      <div class="container is-max-widescreen">
         <div class="columns is-centered">
           <div class="column has-text-centered">
             <h2 class="title is-1 publication-title">
               SEA-Nav: Efficient Policy Learning for Safe and Agile Quadruped Navigation in Cluttered Environments
             </h2>
-            <div class="is-size-5 publication-authors">
-              <span class="author-block">Shiyi Chen<sup>1</sup>,</span>
-              <span class="author-block">Mingye Yang<sup>2</sup>,</span>
-              <span class="author-block">Haiyan Mao<sup>1</sup>,</span>
-              <span class="author-block">Jiaqi Zhang<sup>1</sup>,</span>
-              <span class="author-block">Haiyi Liu<sup>1</sup>,</span>
+            <div class="is-size-4 publication-authors">
+              <span class="author-block">Shiyi Chen,</span>
+              <span class="author-block">Mingye Yang,</span>
+              <span class="author-block">Haiyan Mao,</span>
+              <span class="author-block">Jiaqi Zhang,</span>
+              <span class="author-block">Haiyi Liu,</span>
             </div>
-            <div class="is-size-5 publication-authors">
-              <span class="author-block">Shuheng He<sup>1</sup>,</span>
-              <span class="author-block">Debing Zhang<sup>1</sup>,</span>
-              <span class="author-block">Zihao Qiu<sup>1</sup>,</span>
-              <span class="author-block">Chun Zhang<sup>1</sup></span>
+            <div class="is-size-4 publication-authors">
+              <span class="author-block">Shuheng He,</span>
+              <span class="author-block">Debing Zhang,</span>
+              <span class="author-block">Zihao Qiu,</span>
+              <span class="author-block">Chun Zhang</span>
             </div>
-            <div class="is-size-5 publication-authors">
-              <span class="author-block"><sup>1</sup>Tsinghua University,</span>
-              <span class="author-block"><sup>2</sup>Imperial College London</span>
+            <div class="is-size-4 publication-authors" style="display: flex; align-items: center; justify-content: center; gap: 40px; margin-top: 25px;">
+              <span class="author-block"><img src="./static/images/Tsinghua_University-Log.png" alt="Tsinghua University" style="height: 100px; vertical-align: middle;"></span>
+              <span class="author-block"><img src="./static/images/icl_logo.png" alt="Imperial College London" style="height: 80px; vertical-align: middle;"></span>
             </div>
             <div class="publication-links">
               <span class="link-block">
@@ -86,7 +86,7 @@
   </section>
 
   <section class="hero teaser">
-    <div class="container is-max-desktop has-text-centered">
+    <div class="container is-max-widescreen has-text-centered">
       <video id="teaser" autoplay controls muted preload playsinline style="max-width: 100%; height: auto;">
         <source src="./static/videos/main_h264.mp4" type="video/mp4">
       </video>
@@ -94,10 +94,10 @@
   </section>
 
   <section class="section">
-    <div class="container is-max-desktop">
+    <div class="container is-max-widescreen">
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
-          <h2 class="title is-3">Abstract</h2>
+          <h2 class="title is-2">Abstract</h2>
           <div class="content has-text-justified">
             Efficiently training quadruped robot navigation in densely cluttered environments remains a significant challenge. Existing methods are either limited by a lack of safety and agility in simple obstacle distributions or suffer from slow locomotion in complex environments, often requiring excessively long training phases. To this end, we propose SEA-Nav (Safe, Efficient, and Agile Navigation), a reinforcement learning framework for quadruped navigation. Within diverse and dense obstacle environments, a differentiable control barrier function (CBF)-based shield constraints the navigation policy to output safe velocity commands. An adaptive collision replay mechanism and hazardous exploration rewards are introduced to increase the probability of learning from critical experiences, guiding efficient exploration and exploitation. Finally, kinematic action constraints are incorporated to ensure safe velocity commands, facilitating successful physical deployment. To the best of our knowledge, this is the first approach that achieves highly challenging quadruped navigation in the real world with minute-level training time.
           </div>
@@ -107,18 +107,18 @@
   </section>
 
   <section class="section">
-    <div class="container is-max-desktop">
+    <div class="container is-max-widescreen">
       <div class="columns is-centered has-text-centered">
         <div class="column">
-          <h3 class="title is-4">Framework Overview</h3>
+          <h3 class="title is-2">Framework Overview</h3>
         </div>
       </div>
       <div class="content has-text-centered">
-        <img width="50%" src="./static/images/pipeline.png" alt="SEA-Nav framework">
+        <img width="100%" src="./static/images/pipeline.png" alt="SEA-Nav framework">
       </div>
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
-          <div class="content has-text-justified" style="max-width: 700px; margin: 0 auto;">
+          <div class="content has-text-justified" style="max-width: 1000px; margin: 0 auto;">
             We present SEA-Nav, a highly efficient RL navigation framework for quadruped robots that integrates ACSI experience replay and an end-to-end differentiable LSE-CBF shield. It achieves agile and safe deployment with minute-level training.
           </div>
         </div>
@@ -127,10 +127,10 @@
   </section>
 
   <section class="section">
-    <div class="container is-max-desktop">
+    <div class="container is-max-widescreen">
       <div class="columns is-centered has-text-centered">
         <div class="column">
-          <h3 class="title is-4">One-take Demonstration</h3>
+          <h3 class="title is-2">One-take Demonstration</h3>
         </div>
       </div>
       <div class="columns is-centered has-text-centered">
@@ -162,8 +162,8 @@
   </section>
 
   <section class="section">
-    <div class="container is-max-desktop">
-      <h3 class="title is-4">Cluttered Room</h3>
+    <div class="container is-max-widescreen">
+      <h3 class="title is-2">Cluttered Room</h3>
       <div class="columns is-centered">
         <div class="column">
           <div class="content has-text-centered">
@@ -186,8 +186,8 @@
   </section>
 
   <section class="section">
-    <div class="container is-max-desktop">
-      <h3 class="title is-4">Dynamic Obstacle</h3>
+    <div class="container is-max-widescreen">
+      <h3 class="title is-2">Dynamic Obstacle</h3>
       <div class="columns is-centered">
         <div class="column">
           <div class="content has-text-centered">
@@ -210,8 +210,8 @@
   </section>
 
   <section class="section">
-    <div class="container is-max-desktop">
-      <h3 class="title is-4">Obstacle Course</h3>
+    <div class="container is-max-widescreen">
+      <h3 class="title is-2">Obstacle Course</h3>
       <div class="columns is-centered">
         <div class="column">
           <div class="content has-text-centered">
@@ -234,8 +234,8 @@
   </section>
 
   <section class="section">
-    <div class="container is-max-desktop">
-      <h3 class="title is-4">S Blend Track</h3>
+    <div class="container is-max-widescreen">
+      <h3 class="title is-2">S Blend Track</h3>
       <div class="columns is-centered">
         <div class="column">
           <div class="content has-text-centered">
@@ -258,7 +258,7 @@
   </section>
 
   <section class="section" id="footnote-seanav-b">
-    <div class="container is-max-desktop">
+    <div class="container is-max-widescreen">
       <div class="content has-text-justified">
         <p><strong>*</strong> SEA-Nav-b uses the Unitree built-in MPC controller and onboard sparse LiDAR.</p>
       </div>
